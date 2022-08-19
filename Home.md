@@ -1,3 +1,8 @@
+### NOTES
+
+- create accounts for student to prevent fellow to input student id only and make attendance for the other
+  - better alt: qr code, web camera is less expensive compared to barcode scanner?
+
 ##### IDEAS
 
 - [ ] **Pick:**
